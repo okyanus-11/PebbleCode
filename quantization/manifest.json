@@ -1,0 +1,17 @@
+{
+  "model": "okyanus-11/PebbleCode",
+  "status": "awaiting_trained_checkpoint",
+  "source_checkpoint_revision": null,
+  "conversion_tool": null,
+  "conversion_tool_version": null,
+  "quantizer": null,
+  "quantizer_version": null,
+  "artifacts": [
+    {"quantization": "Q2_K", "filename": "PebbleCode-1.5B-Q2_K.gguf", "bytes": null, "sha256": null, "validated": false},
+    {"quantization": "Q3_K_M", "filename": "PebbleCode-1.5B-Q3_K_M.gguf", "bytes": null, "sha256": null, "validated": false},
+    {"quantization": "Q4_K_M", "filename": "PebbleCode-1.5B-Q4_K_M.gguf", "bytes": null, "sha256": null, "validated": false},
+    {"quantization": "Q5_K_M", "filename": "PebbleCode-1.5B-Q5_K_M.gguf", "bytes": null, "sha256": null, "validated": false},
+    {"quantization": "Q6_K", "filename": "PebbleCode-1.5B-Q6_K.gguf", "bytes": null, "sha256": null, "validated": false},
+    {"quantization": "Q8_0", "filename": "PebbleCode-1.5B-Q8_0.gguf", "bytes": null, "sha256": null, "validated": false}
+  ]
+}
